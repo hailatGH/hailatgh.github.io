@@ -2,6 +2,7 @@ import { useProfile } from '../hooks/useProfile'
 import AboutSection from '../components/sections/About'
 import ExperienceSection from '../components/sections/Experience'
 import ProjectsSection from '../components/sections/Projects'
+import AdditionalWorkSection from '../components/sections/AdditionalWork'
 import SkillsSection from '../components/sections/Skills'
 import CertificationsSection from '../components/sections/Certifications'
 
@@ -14,6 +15,7 @@ export default function Index() {
       <AboutSection about={profile.about} />
       <ExperienceSection experience={profile.experience} />
       <ProjectsSection projects={profile.projects} />
+      <AdditionalWorkSection items={profile.additionalWork} />
       <SkillsSection skills={profile.skills} />
       <CertificationsSection certifications={profile.certifications} />
       <div className="container flex flex-col gap-4">

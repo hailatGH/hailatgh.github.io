@@ -17,7 +17,7 @@
     ]
   },
   "about": {
-    "greeting": "Hi, I'm Hailat 👋",
+    "greeting": "Hi, I'm Michael 👋",
     "paragraphs": [
       "I'm a DevOps Engineer at <a href='https://idempotent.ch/' target='_blank' rel='noopener'>Idempotent</a>, a Swiss infrastructure company, working remotely from Addis Ababa. My day-to-day is infrastructure: take a bare server, end up with a production platform. We build and run <a href='https://dixence.dev/' target='_blank' rel='noopener'>Dixence</a> — a software cloud that runs your workloads on the infrastructure you choose. I operate a fleet of RKE2 clusters across Infomaniak, Exoscale, and Hetzner for clients across borders.",
       "I also work across GCP, AWS, and Azure for clients in regulated industries — <strong>Africa CDC</strong> (HIPAA-aligned health data exchange and disease reporting on Azure), <strong>VITAL WorkLife</strong> (PHI-compliant case tracking on GCP), and <strong>KGI Fintech</strong> (insurance platform on AWS). The goal is not just passing an audit — it is building systems where compliance is a property of the code, not a checklist you fill in after the fact.",
@@ -104,6 +104,33 @@
       "impact": "Used across client projects; available publicly on GitHub.",
       "tags": ["Terraform", "OpenTofu", "k3s", "Hetzner", "AKS", "Azure"],
       "url": "https://github.com/hailatGH/infrastructure"
+    }
+  ],
+  "additionalWork": [
+    {
+      "name": "VITAL WorkLife",
+      "description": "HIPAA-compliant member-care platform on GCP — Cloud Run, Cloud SQL, Firebase Auth, BigQuery, Datastream CDC, WORM audit archives, Restate durable workflows, and a custom SAML 2.0 IDP for partner sign-ins.",
+      "url": null
+    },
+    {
+      "name": "Africa CDC HIEMAT",
+      "description": "Public-health data exchange on Azure — Container Apps, PostgreSQL Flexible Server, Key Vault, Service Bus, hub-and-spoke VNet with private endpoints, and OIDC-authenticated CI. Built to Africa CDC's landing zone.",
+      "url": null
+    },
+    {
+      "name": "Africa CDC HDI",
+      "description": "Continental public-health intelligence platform — ClickHouse warehouse, Restate ingestion pipelines, Superset dashboards, TanStack frontend. Currently on Hetzner k3s, migrating to Azure AKS.",
+      "url": null
+    },
+    {
+      "name": "DestaWorks",
+      "description": "HIPAA-compliant healthcare staffing ATS on AWS — NestJS + Next.js + Prisma, AI-assisted resume parsing and candidate scoring, live with 2,500+ clinical candidates (PMHNP, LCSW, NP) and their PHI.",
+      "url": null
+    },
+    {
+      "name": "APTO",
+      "description": "Practice-design decision engine for sports coaches — surfaces what's been neglected, what's over-drilled, and where every minute of practice time is going. Next.js + tRPC + Drizzle, live on AWS.",
+      "url": null
     }
   ],
   "skills": {

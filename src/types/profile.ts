@@ -49,11 +49,18 @@ export interface Certification {
   url: string;
 }
 
+export interface AdditionalWork {
+  name: string;
+  description: string;
+  url: string | null;
+}
+
 export interface Profile {
   personal: Personal;
   about: About;
   experience: Experience[];
   projects: Project[];
+  additionalWork: AdditionalWork[];
   skills: Record<string, string>;
   education: Education[];
   certifications: Certification[];
