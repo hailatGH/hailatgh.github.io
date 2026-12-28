@@ -10,6 +10,7 @@
     "social": [
       { "label": "LinkedIn", "url": "https://linkedin.com/in/hailat/" },
       { "label": "GitHub", "url": "https://github.com/hailatGH" },
+      { "label": "Twitter", "url": "https://twitter.com/hailat_x" },
       { "label": "WhatsApp", "url": "https://wa.me/251912828397" },
       { "label": "Telegram", "url": "https://t.me/hailat_tg" },
       { "label": "Email", "url": "mailto:hailemichael.atrsaw@gmail.com" }
@@ -18,30 +19,30 @@
   "about": {
     "greeting": "Hi, I'm Hailat 👋",
     "paragraphs": [
-      "I'm a DevOps Engineer at <a href='https://exponent.ch/' target='_blank' rel='noopener'>Exponent</a>, where I architect and operate production infrastructure across <strong>6 cloud providers</strong> (AWS, Azure, GCP, Digital Ocean, Infomaniak, Exoscale). With <strong>4+ years of production experience</strong>, I currently manage <strong>12+ Kubernetes clusters</strong>, <strong>30+ microservices</strong>, and <strong>12+ production environments</strong>, maintaining <strong>99.9% uptime</strong> for systems serving <strong>20k+ daily active users</strong>.",
-      "I specialize in building automation that scales — reduced deployment times from 45 to 8 minutes, cut service onboarding time by 80%, and decreased infrastructure operations by 70% through custom tooling. I've engineered a <strong>Multi-Cloud K8s Provisioner</strong> managing 50+ nodes, a <strong>Cloud-Native Database Backup Orchestrator</strong> protecting 30+ PostgreSQL instances with 99.99% success rate, and reusable infrastructure libraries adopted by 10+ engineering teams. I've also achieved <strong>35% cloud cost reduction</strong> through automated lifecycle management.",
-      "Key enterprise deployments include <strong>Africa CDC</strong> (Azure health information exchange and disease reporting), <strong>VITAL WorkLife</strong> (GCP PHI-compliant case tracking), <strong>KGI Fintech</strong> (AWS fintech/insurance platform), and <strong>Dixence</strong> (Swiss managed Kubernetes provider on OpenStack).",
-      "Beyond infrastructure automation, I design enterprise observability stacks (Prometheus, Grafana, Loki, Mimir), implement zero-trust security patterns, lead on-call rotations, and build CI/CD pipelines. Previously, I developed high-performance APIs as a Backend Developer, giving me deep understanding of both infrastructure and application layers."
+      "I'm a DevOps Engineer at <a href='https://idempotent.ch/' target='_blank' rel='noopener'>Idempotent</a>, a Swiss infrastructure company, working remotely from Addis Ababa. My day-to-day is infrastructure: take a bare server, end up with a production platform. We build and run <a href='https://dixence.dev/' target='_blank' rel='noopener'>Dixence</a> — a software cloud that runs your workloads on the infrastructure you choose. I operate a fleet of RKE2 clusters across Infomaniak, Exoscale, and Hetzner for clients across borders.",
+      "I also work across GCP, AWS, and Azure for clients in regulated industries — <strong>Africa CDC</strong> (HIPAA-aligned health data exchange and disease reporting on Azure), <strong>VITAL WorkLife</strong> (PHI-compliant case tracking on GCP), and <strong>KGI Fintech</strong> (insurance platform on AWS). The goal is not just passing an audit — it is building systems where compliance is a property of the code, not a checklist you fill in after the fact.",
+      "Part of the job is on-call: reading every alert before anyone wakes up and having the context ready when they do. That means building the observability to make incidents short, writing runbooks that reflect how systems actually fail, and treating every page as a signal that something in the design needs to close.",
+      "I specialize in the automation that multiplies a team's reach — reduced deployment times from 45 to 8 minutes, cut service onboarding time by 80%, decreased infrastructure operations by 70%. I've also engineered a <strong>Multi-Cloud K8s Provisioner</strong> managing 50+ nodes and a <strong>Cloud-Native Database Backup Orchestrator</strong> protecting 30+ PostgreSQL instances with 99.99% success rate."
     ]
   },
   "experience": [
     {
       "role": "DevOps Engineer",
-      "company": "Exponent",
-      "companyUrl": "https://exponent.ch/",
+      "company": "Idempotent",
+      "companyUrl": "https://idempotent.ch/",
       "period": "July 2023 – Present",
-      "duration": "2.9 years",
+      "duration": "2.5+ years",
       "highlights": [
-        "Designed and provisioned multi-cloud infrastructure across AWS, Azure, GCP, Digital Ocean, Infomaniak, and Exoscale using Terraform, Terragrunt, and OpenTofu, maintaining 12+ production environments with high consistency.",
+        "Operate a fleet of RKE2 clusters across Infomaniak, Exoscale, and Hetzner Cloud for clients including Cheel, Ketl, Valbilon, and Eclara — managing production, preprod, and infra clusters per client.",
+        "Build and run Dixence — a software cloud platform that lets clients run their workloads on the infrastructure they choose, with full observability, zero-trust access, and managed Kubernetes.",
+        "Designed and provisioned multi-cloud infrastructure across AWS, Azure, GCP, Digital Ocean, Infomaniak, and Exoscale using Terraform, Terragrunt, and OpenTofu, maintaining 12+ production environments.",
         "Orchestrated 12+ managed (EKS, AKS, GKE) and self-hosted RKE2 clusters, implementing Kyverno for policy enforcement and Cert-Manager for automated TLS management.",
-        "Developed robust GitLab CI and GitHub Actions pipelines, reducing deployment time from 45 to 8 minutes.",
-        "Deployed and managed a full-scale observability stack (Grafana, Prometheus, Loki, Mimir) monitoring 30+ services; established SLIs/SLOs achieving 99.9% uptime.",
+        "Deployed and managed a full-scale observability stack (Grafana, Prometheus, Loki, Mimir) monitoring 30+ services; established SLIs/SLOs achieving 99.9% uptime and led on-call rotations.",
         "Implemented automated CNPG database backups for 30+ PostgreSQL instances, centralized secret management via Infisical, and zero-trust access control through Teleport.",
-        "Built internal CLI tools reducing common operations time by 70%; integrated Renovate bot for automated dependency management across 20+ repositories.",
-        "Architected Africa CDC HIEMAT on Azure: Container Apps, PostgreSQL Flexible Server, Key Vault, Service Bus, and Blob Storage with VNET-integrated private endpoints.",
-        "Engineered VITAL WorkLife on GCP: Cloud Run, Cloud SQL, Firebase Auth, BigQuery, Datastream CDC, ephemeral preview environments with automated database cloning per PR.",
-        "Provisioned KGI Fintech on AWS: ECS Fargate, RDS PostgreSQL, 13 SQS queues, Site-to-Site IPSec VPN to on-premises.",
-        "Architected Dixence managed K8s on OpenStack: self-hosted RKE2 clusters, GitLab CE, full observability stack, Teleport, Envoy Gateway, and CloudNativePG with Barman Cloud backups."
+        "Built internal CLI tools reducing common operations time by 70%; integrated Renovate for automated dependency management across 20+ repositories.",
+        "Architected Africa CDC HIEMAT and HDI on Azure: Container Apps, PostgreSQL Flexible Server, Key Vault, Service Bus, and AKS with VNET-integrated private endpoints and HIPAA-aligned controls.",
+        "Engineered VITAL WorkLife on GCP: Cloud Run, Cloud SQL, Firebase Auth, BigQuery, Datastream CDC, with ephemeral preview environments and automated database cloning per PR.",
+        "Provisioned KGI Fintech on AWS: ECS Fargate, RDS PostgreSQL, 13 SQS queues, Site-to-Site IPSec VPN to on-premises, with self-provisioning CI/CD via Terraform."
       ]
     },
     {
@@ -126,7 +127,7 @@
     "Infrastructure as Code": "Terraform, Terragrunt, OpenTofu, Ansible, Packer",
     "CI/CD": "GitLab CI, GitHub Actions, Azure DevOps, Dependabot, Renovate",
     "Observability": "Prometheus, Grafana, Loki, Mimir, CloudWatch, Azure Monitor, Sentry",
-    "Programming": "Python (FastAPI, Django, Litestar), Bash",
+    "Programming": "Python (FastAPI, Django, Litestar), Rust, Bash",
     "Security": "Teleport, HashiCorp Vault, Infisical, 1Password",
     "Networking": "Site-to-Site VPN, Ingress Nginx, Traefik, Envoy Gateway, VPC Design"
   },
