@@ -108,6 +108,16 @@
   ],
   "additionalWork": [
     {
+      "name": "Maya-Flix",
+      "description": "Video-on-demand and live-event streaming platform — NestJS API, React web app, Directus CMS, Mux-powered video, mobile apps, and Helm-managed Kubernetes with Terragrunt infra across preprod and production.",
+      "url": null
+    },
+    {
+      "name": "KGI Fintech",
+      "description": "AWS insurance and fintech platform — ECS Fargate, RDS PostgreSQL, 13 SQS queues for async messaging, Site-to-Site IPSec VPN to on-premises Checkpoint firewall, and self-provisioning CI/CD via Terraform.",
+      "url": null
+    },
+    {
       "name": "VITAL WorkLife",
       "description": "HIPAA-compliant member-care platform on GCP — Cloud Run, Cloud SQL, Firebase Auth, BigQuery, Datastream CDC, WORM audit archives, Restate durable workflows, and a custom SAML 2.0 IDP for partner sign-ins.",
       "url": null
