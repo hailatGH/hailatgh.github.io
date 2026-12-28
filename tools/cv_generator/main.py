@@ -17,6 +17,7 @@ def generate_pdf(html_content: str):
     from weasyprint import HTML, CSS
     import tempfile
 
+    static_dir = Path(__file__).parent / "static"
     output_file = Path(__file__).parent.parent.parent / "public" / "assets" / "cv.pdf"
     output_file.parent.mkdir(parents=True, exist_ok=True)
 
@@ -29,7 +30,9 @@ def generate_pdf(html_content: str):
         tmp.write(html_content)
         tmp_path = tmp.name
 
-    HTML(filename=tmp_path).write_pdf(str(output_file), stylesheets=[CSS(string=css_style)])
+    HTML(filename=tmp_path, base_url=str(static_dir)).write_pdf(
+        str(output_file), stylesheets=[CSS(string=css_style)]
+    )
     Path(tmp_path).unlink()
     print(f"✓ CV generated: {output_file}")
 
