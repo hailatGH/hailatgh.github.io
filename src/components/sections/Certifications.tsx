@@ -1,6 +1,7 @@
 import type { Certification } from '../../types/profile'
 
 export default function CertificationsSection({ certifications }: { certifications: Certification[] }) {
+  if (!certifications?.length) return null
   return (
     <div className="container flex flex-col gap-4">
       <h2 className="text-xl font-semibold">Certifications</h2>

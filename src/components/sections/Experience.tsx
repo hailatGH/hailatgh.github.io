@@ -1,6 +1,7 @@
 import type { Experience } from '../../types/profile'
 
 export default function ExperienceSection({ experience }: { experience: Experience[] }) {
+  if (!experience?.length) return null
   return (
     <div className="container flex flex-col gap-4">
       <h2 className="text-xl font-semibold">Experience</h2>

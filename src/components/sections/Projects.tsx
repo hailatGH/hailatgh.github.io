@@ -1,6 +1,7 @@
 import type { Project } from '../../types/profile'
 
 export default function ProjectsSection({ projects }: { projects: Project[] }) {
+  if (!projects?.length) return null
   return (
     <div className="container flex flex-col gap-4">
       <h2 className="text-xl font-semibold">Featured Projects</h2>
