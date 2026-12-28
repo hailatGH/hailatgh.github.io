@@ -74,52 +74,36 @@
   ],
   "projects": [
     {
-      "name": "Multi-Cloud K8s Provisioner",
-      "description": "Custom automation framework provisioning self-hosted RKE2 clusters using custom CRDs and Terraform. Manages 8 production clusters and 50+ nodes with 95% reduction in manual deployment effort.",
-      "problem": "Overcame the lack of managed Kubernetes services on niche cloud providers by engineering a custom solution for automated lifecycle management and horizontal cluster autoscaling.",
-      "impact": "95% reduction in manual deployment effort; manages 8 production clusters, 50+ nodes.",
-      "tags": ["Python", "RKE2", "Terraform", "Terragrunt", "Cloud-Init", "Packer", "Ansible"],
+      "name": "Datacycle",
+      "description": "Kubernetes-native database backup and restore service for Dixence. Discovers CloudNativePG and Redis instances via annotations, encrypts every backup with age, and stores it in S3-compatible object storage with configurable retention and Object Lock. A TanStack UI over a Hono API, with workflows running on Substantial.",
+      "problem": "Needed a non-invasive, cluster-native backup mechanism that required no changes to workloads — just an annotation.",
+      "impact": "Runs in production across Dixence clusters protecting 30+ database instances.",
+      "tags": ["TypeScript", "TanStack", "Hono", "Kubernetes", "PostgreSQL", "Redis", "age"],
       "url": null
     },
     {
-      "name": "Cloud-Native Database Backup Orchestrator",
-      "description": "K8s-native backup automation using resource annotations to auto-discover and back up 30+ database instances. Supports multi-cloud retention policies and offsite synchronization without manual configuration.",
-      "problem": "Addressed the need for a non-invasive, decentralized backup mechanism for diverse CNPG workloads on Kubernetes.",
-      "impact": "99.99% backup success rate across 30+ PostgreSQL instances.",
-      "tags": ["Python", "Kubernetes API", "S3", "PostgreSQL"],
+      "name": "Bisse",
+      "description": "Identity-based private network written in Rust. Every workload, person, CI job, and host is attested by its zone's authority; each flow is decided by a Cedar policy on those identities. Zones cover Kubernetes pods, people, CI jobs, bare-metal hosts (TPM attestation), and NetBird peers — all over WireGuard.",
+      "problem": "Needed zero-trust connectivity across clusters, people, and CI pipelines without bolting on a managed service.",
+      "impact": "Deployed on Dixence's behemoth cluster; replaces Teleport for cluster-internal networking.",
+      "tags": ["Rust", "WireGuard", "SPIFFE", "Cedar", "Kubernetes", "Zero-Trust"],
       "url": null
     },
     {
-      "name": "Enterprise Site-to-Site VPN",
-      "description": "Multi-tenant VPN relay system using a unique two-hop IPsec tunnel (Customer ↔ Relay VM ↔ K8s Pod), supporting 8 concurrent client connections with network isolation and centralized traffic management.",
-      "problem": "Resolved secure connectivity for third-party clients needing isolated access to internal Kubernetes services.",
-      "impact": "Supports 8 concurrent client connections; ensures full network isolation per provider.",
-      "tags": ["StrongSwan", "IPsec", "Terragrunt", "OpenStack", "Bash"],
+      "name": "XKS",
+      "description": "Dixence's Kubernetes distribution — provisions RKE2 clusters on Exoscale and Infomaniak from a single YAML spec. The CLI generates Terragrunt, pushes secrets over SSH (host-key-pinned, never in user-data), applies units in order, and writes a kubeconfig. Supports CIS hardening, gVisor, Cilium WireGuard encryption, and Object Lock boot volumes.",
+      "problem": "No managed Kubernetes on Infomaniak or Exoscale — needed a reproducible, scriptable way to run production clusters on those clouds.",
+      "impact": "Powers all Dixence-managed clusters; used daily to provision and update client infrastructure.",
+      "tags": ["Rust", "Python", "RKE2", "Terragrunt", "Exoscale", "Infomaniak", "Cilium"],
       "url": null
     },
     {
-      "name": "Versatile Helm Chart",
-      "description": "Standard Library Helm chart supporting both Deployment and StatefulSet via value toggles. Pre-configured patterns for Ingress Nginx, Traefik, Cert-Manager, and autoscaling — adopted by 60+ microservices.",
-      "problem": "Eliminated configuration drift and duplicated Helm code across dozens of microservices.",
-      "impact": "80% reduction in service onboarding time; adopted by 60+ microservices across 10 teams.",
-      "tags": ["Helm", "Kubernetes", "YAML"],
-      "url": null
-    },
-    {
-      "name": "Error Tracking Proxy",
-      "description": "Centralized middleware proxy that routes application errors to appropriate monitoring projects while managing sensitive project tokens at the gateway level.",
-      "problem": "Abstracted project-specific DSNs and provided a unified entry point for error reporting.",
-      "impact": "Improved security and event filtering; centralized error routing for all services.",
-      "tags": ["FastAPI", "Python", "Docker"],
-      "url": null
-    },
-    {
-      "name": "Infrastructure Libraries",
-      "description": "Versioned library of 20+ reusable IaC modules and CI templates. Standardizes VPC peering, EKS hardening, and multi-stage builds — adopted across 10 engineering teams.",
-      "problem": "Standardized organizational security and deployment patterns to ensure consistent quality across teams.",
-      "impact": "Adopted by 10+ engineering teams across 20+ repositories.",
-      "tags": ["Terraform", "Terragrunt", "GitLab CI", "GitHub Actions"],
-      "url": null
+      "name": "Infrastructure Modules",
+      "description": "Public Terraform/OpenTofu module monorepo. Provides terraform-hcloud-k3s (multi-node k3s on Hetzner Cloud, every node is both control-plane and worker) and aks (Azure Kubernetes Service cluster with optional resource group, subnet, NSG, and NAT gateway). Consumed as private git sources.",
+      "problem": "Needed reusable, versioned IaC primitives for recurring Hetzner and Azure deployments.",
+      "impact": "Used across client projects; available publicly on GitHub.",
+      "tags": ["Terraform", "OpenTofu", "k3s", "Hetzner", "AKS", "Azure"],
+      "url": "https://github.com/hailatGH/infrastructure"
     }
   ],
   "skills": {
