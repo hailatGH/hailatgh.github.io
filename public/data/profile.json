@@ -1,0 +1,156 @@
+{
+  "personal": {
+    "name": "Hailemichael Atrsaw Tibebu",
+    "title": "DevOps Engineer | SRE | Platform Engineer",
+    "location": "Addis Ababa, Ethiopia",
+    "phone": "+251 912 828397",
+    "email": "hailemichael.atrsaw@gmail.com",
+    "photo": "assets/profile.jpg",
+    "cv": "assets/latest_CV.pdf",
+    "social": [
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/hailat/" },
+      { "label": "GitHub", "url": "https://github.com/hailatGH" },
+      { "label": "WhatsApp", "url": "https://wa.me/251912828397" },
+      { "label": "Telegram", "url": "https://t.me/hailat_tg" },
+      { "label": "Email", "url": "mailto:hailemichael.atrsaw@gmail.com" }
+    ]
+  },
+  "about": {
+    "greeting": "Hi, I'm Hailat 👋",
+    "paragraphs": [
+      "I'm a DevOps Engineer at <a href='https://exponent.ch/' target='_blank' rel='noopener'>Exponent</a>, where I architect and operate production infrastructure across <strong>6 cloud providers</strong> (AWS, Azure, GCP, Digital Ocean, Infomaniak, Exoscale). With <strong>4+ years of production experience</strong>, I currently manage <strong>12+ Kubernetes clusters</strong>, <strong>30+ microservices</strong>, and <strong>12+ production environments</strong>, maintaining <strong>99.9% uptime</strong> for systems serving <strong>20k+ daily active users</strong>.",
+      "I specialize in building automation that scales — reduced deployment times from 45 to 8 minutes, cut service onboarding time by 80%, and decreased infrastructure operations by 70% through custom tooling. I've engineered a <strong>Multi-Cloud K8s Provisioner</strong> managing 50+ nodes, a <strong>Cloud-Native Database Backup Orchestrator</strong> protecting 30+ PostgreSQL instances with 99.99% success rate, and reusable infrastructure libraries adopted by 10+ engineering teams. I've also achieved <strong>35% cloud cost reduction</strong> through automated lifecycle management.",
+      "Key enterprise deployments include <strong>Africa CDC</strong> (Azure health information exchange and disease reporting), <strong>VITAL WorkLife</strong> (GCP PHI-compliant case tracking), <strong>KGI Fintech</strong> (AWS fintech/insurance platform), and <strong>Dixence</strong> (Swiss managed Kubernetes provider on OpenStack).",
+      "Beyond infrastructure automation, I design enterprise observability stacks (Prometheus, Grafana, Loki, Mimir), implement zero-trust security patterns, lead on-call rotations, and build CI/CD pipelines. Previously, I developed high-performance APIs as a Backend Developer, giving me deep understanding of both infrastructure and application layers."
+    ]
+  },
+  "experience": [
+    {
+      "role": "DevOps Engineer",
+      "company": "Exponent",
+      "companyUrl": "https://exponent.ch/",
+      "period": "July 2023 – Present",
+      "duration": "2.9 years",
+      "highlights": [
+        "Designed and provisioned multi-cloud infrastructure across AWS, Azure, GCP, Digital Ocean, Infomaniak, and Exoscale using Terraform, Terragrunt, and OpenTofu, maintaining 12+ production environments with high consistency.",
+        "Orchestrated 12+ managed (EKS, AKS, GKE) and self-hosted RKE2 clusters, implementing Kyverno for policy enforcement and Cert-Manager for automated TLS management.",
+        "Developed robust GitLab CI and GitHub Actions pipelines, reducing deployment time from 45 to 8 minutes.",
+        "Deployed and managed a full-scale observability stack (Grafana, Prometheus, Loki, Mimir) monitoring 30+ services; established SLIs/SLOs achieving 99.9% uptime.",
+        "Implemented automated CNPG database backups for 30+ PostgreSQL instances, centralized secret management via Infisical, and zero-trust access control through Teleport.",
+        "Built internal CLI tools reducing common operations time by 70%; integrated Renovate bot for automated dependency management across 20+ repositories.",
+        "Architected Africa CDC HIEMAT on Azure: Container Apps, PostgreSQL Flexible Server, Key Vault, Service Bus, and Blob Storage with VNET-integrated private endpoints.",
+        "Engineered VITAL WorkLife on GCP: Cloud Run, Cloud SQL, Firebase Auth, BigQuery, Datastream CDC, ephemeral preview environments with automated database cloning per PR.",
+        "Provisioned KGI Fintech on AWS: ECS Fargate, RDS PostgreSQL, 13 SQS queues, Site-to-Site IPSec VPN to on-premises.",
+        "Architected Dixence managed K8s on OpenStack: self-hosted RKE2 clusters, GitLab CE, full observability stack, Teleport, Envoy Gateway, and CloudNativePG with Barman Cloud backups."
+      ]
+    },
+    {
+      "role": "DevOps Engineer",
+      "company": "Tefer (Contracted by Stableduel)",
+      "companyUrl": null,
+      "period": "February 2022 – July 2023",
+      "duration": "1.4 years",
+      "highlights": [
+        "Designed and scaled AWS and Azure infrastructure handling 20k+ daily active users and 3k+ concurrent requests using IaC patterns.",
+        "Built and maintained enterprise CI/CD pipelines in Azure DevOps with secure secret injection and optimized build stages.",
+        "Implemented lifecycle policies for ECR/ACR and S3/Blob storage, reducing monthly cloud expenditures by 35%.",
+        "Standardized database scheduled backup strategies (onsite and offsite) to ensure business continuity."
+      ]
+    },
+    {
+      "role": "Backend & Cloud Developer",
+      "company": "Tefer (Contracted by Stableduel)",
+      "companyUrl": null,
+      "period": "March 2021 – February 2022",
+      "duration": "1 year",
+      "highlights": [
+        "Engineered high-performance REST APIs using Python (Django Rest Framework, FastAPI) with real-time communication via WebSockets.",
+        "Developed multi-stage optimized Docker images and managed background task processing using Celery and Redis.",
+        "Provisioned AWS infrastructure (ECS Fargate, RDS, SQS, SNS) using Terraform, laying the groundwork for automated scaling."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Multi-Cloud K8s Provisioner",
+      "description": "Custom automation framework provisioning self-hosted RKE2 clusters using custom CRDs and Terraform. Manages 8 production clusters and 50+ nodes with 95% reduction in manual deployment effort.",
+      "problem": "Overcame the lack of managed Kubernetes services on niche cloud providers by engineering a custom solution for automated lifecycle management and horizontal cluster autoscaling.",
+      "impact": "95% reduction in manual deployment effort; manages 8 production clusters, 50+ nodes.",
+      "tags": ["Python", "RKE2", "Terraform", "Terragrunt", "Cloud-Init", "Packer", "Ansible"],
+      "url": null
+    },
+    {
+      "name": "Cloud-Native Database Backup Orchestrator",
+      "description": "K8s-native backup automation using resource annotations to auto-discover and back up 30+ database instances. Supports multi-cloud retention policies and offsite synchronization without manual configuration.",
+      "problem": "Addressed the need for a non-invasive, decentralized backup mechanism for diverse CNPG workloads on Kubernetes.",
+      "impact": "99.99% backup success rate across 30+ PostgreSQL instances.",
+      "tags": ["Python", "Kubernetes API", "S3", "PostgreSQL"],
+      "url": null
+    },
+    {
+      "name": "Enterprise Site-to-Site VPN",
+      "description": "Multi-tenant VPN relay system using a unique two-hop IPsec tunnel (Customer ↔ Relay VM ↔ K8s Pod), supporting 8 concurrent client connections with network isolation and centralized traffic management.",
+      "problem": "Resolved secure connectivity for third-party clients needing isolated access to internal Kubernetes services.",
+      "impact": "Supports 8 concurrent client connections; ensures full network isolation per provider.",
+      "tags": ["StrongSwan", "IPsec", "Terragrunt", "OpenStack", "Bash"],
+      "url": null
+    },
+    {
+      "name": "Versatile Helm Chart",
+      "description": "Standard Library Helm chart supporting both Deployment and StatefulSet via value toggles. Pre-configured patterns for Ingress Nginx, Traefik, Cert-Manager, and autoscaling — adopted by 60+ microservices.",
+      "problem": "Eliminated configuration drift and duplicated Helm code across dozens of microservices.",
+      "impact": "80% reduction in service onboarding time; adopted by 60+ microservices across 10 teams.",
+      "tags": ["Helm", "Kubernetes", "YAML"],
+      "url": null
+    },
+    {
+      "name": "Error Tracking Proxy",
+      "description": "Centralized middleware proxy that routes application errors to appropriate monitoring projects while managing sensitive project tokens at the gateway level.",
+      "problem": "Abstracted project-specific DSNs and provided a unified entry point for error reporting.",
+      "impact": "Improved security and event filtering; centralized error routing for all services.",
+      "tags": ["FastAPI", "Python", "Docker"],
+      "url": null
+    },
+    {
+      "name": "Infrastructure Libraries",
+      "description": "Versioned library of 20+ reusable IaC modules and CI templates. Standardizes VPC peering, EKS hardening, and multi-stage builds — adopted across 10 engineering teams.",
+      "problem": "Standardized organizational security and deployment patterns to ensure consistent quality across teams.",
+      "impact": "Adopted by 10+ engineering teams across 20+ repositories.",
+      "tags": ["Terraform", "Terragrunt", "GitLab CI", "GitHub Actions"],
+      "url": null
+    }
+  ],
+  "skills": {
+    "Cloud Platforms": "AWS, Azure, GCP, Digital Ocean, Infomaniak, Exoscale, Hetzner, OpenStack",
+    "Containerization & Orchestration": "Kubernetes (EKS, AKS, GKE, RKE2), Docker, Helm, Docker Compose",
+    "Infrastructure as Code": "Terraform, Terragrunt, OpenTofu, Ansible, Packer",
+    "CI/CD": "GitLab CI, GitHub Actions, Azure DevOps, Dependabot, Renovate",
+    "Observability": "Prometheus, Grafana, Loki, Mimir, CloudWatch, Azure Monitor, Sentry",
+    "Programming": "Python (FastAPI, Django, Litestar), Bash",
+    "Security": "Teleport, HashiCorp Vault, Infisical, 1Password",
+    "Networking": "Site-to-Site VPN, Ingress Nginx, Traefik, Envoy Gateway, VPC Design"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Electrical and Computer Engineering",
+      "focus": "Computer Engineering",
+      "institution": "Jimma University",
+      "year": "2021"
+    },
+    {
+      "degree": "AWS Cloud Computing",
+      "institution": "ALX Africa",
+      "year": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "url": "https://www.credly.com/badges/4898bdae-19da-4ce7-b501-4ef43db0737e"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "url": "https://www.credly.com/badges/e630c56d-ab6e-4f98-b6da-cfce5263ad38"
+    }
+  ]
+}

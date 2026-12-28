@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Nunito', sans-serif;
+}
+
+body {
+  @apply bg-white text-zinc-800;
+}
+
+.container {
+  @apply max-w-2xl mx-auto px-4;
+}
+
+.content {
+  @apply flex flex-col gap-4;
+}
+.content h2 {
+  @apply text-xl font-semibold;
+}
+.content p {
+  @apply leading-relaxed;
+}
+.content a {
+  @apply text-zinc-800 underline underline-offset-2 decoration-zinc-400 hover:decoration-zinc-800;
+}
