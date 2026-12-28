@@ -40,6 +40,18 @@
     },
     {
       "role": "DevOps Engineer",
+      "company": "ETM Software PLC",
+      "companyUrl": null,
+      "period": "2024 – Present",
+      "duration": null,
+      "highlights": [
+        "Architected Azure infrastructure for Africa CDC HIEMAT (health information exchange) and HDI (continental public health data platform) — AKS, Container Apps, PostgreSQL, Key Vault, and Service Bus with VNET-integrated private endpoints and HIPAA-aligned controls.",
+        "Built Meridian, an internal multi-cloud ledger that syncs live resources and costs from AWS, Azure, GCP, DigitalOcean, Hetzner, and Kubernetes into a single Postgres-backed inventory.",
+        "Delivered infrastructure for Maya-Flix and other client platforms — containerized services, managed databases, and CI/CD pipelines."
+      ]
+    },
+    {
+      "role": "DevOps Engineer",
       "company": "Tefer (Contracted by Stableduel)",
       "companyUrl": null,
       "period": "February 2022 – July 2023",

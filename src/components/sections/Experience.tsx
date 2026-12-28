@@ -9,7 +9,7 @@ export default function ExperienceSection({ experience }: { experience: Experien
           <div key={exp.role + exp.company} className="grid sm:grid-cols-4 gap-y-1">
             <dt className="col-span-1 text-sm text-zinc-500 pt-0.5">
               <div>{exp.period}</div>
-              <div className="text-xs">{exp.duration}</div>
+              {exp.duration && <div className="text-xs">{exp.duration}</div>}
             </dt>
             <dd className="col-span-3">
               <h3 className="text-base font-semibold">
